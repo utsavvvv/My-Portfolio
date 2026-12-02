@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Iconic Looks Salon · Sector 76, Noida (website preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#1d1a17;--cream:#f7f1ea;--sand:#ead9c6;--gold:#b8875a;--rose:#c9897a;--muted:#6f655c}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .note{background:var(--ink);color:#f7f1ea;font-size:12.5px;text-align:center;padding:8px 14px;letter-spacing:.02em}
+  .note b{color:#e8c39b}
+  header{position:sticky;top:0;z-index:20;background:rgba(247,241,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e6d8c8}
+  .nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px}
+  .logo{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;letter-spacing:.02em}
+  .logo span{color:var(--gold);font-style:italic}
+  .nav ul{display:flex;gap:26px;list-style:none;font-size:14px;font-weight:500}
+  .nav ul a:hover{color:var(--gold)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;font-weight:600;font-size:14.5px;transition:transform .2s,background .2s}
+  .btn:hover{transform:translateY(-2px);background:#3a322b}
+  .btn.light{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+  .btn.wa{background:#1f9d55}
+  .hero{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:70px 22px 80px}
+  .eyebrow{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  h1{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(44px,6vw,76px);line-height:1.02;margin:14px 0 18px}
+  h1 em{color:var(--rose)}
+  .lead{font-size:17.5px;color:var(--muted);max-width:520px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 26px}
+  .rating{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--muted)}
+  .stars{color:#e0a336;font-size:18px;letter-spacing:2px}
+  .art{position:relative;aspect-ratio:4/5;border-radius:220px 220px 28px 28px;overflow:hidden;background:
+      radial-gradient(120% 80% at 70% 15%,#f3d6bd 0,transparent 55%),
+      radial-gradient(90% 70% at 20% 90%,#c9897a 0,transparent 60%),
+      linear-gradient(160deg,#e9cdb3,#b8875a 70%,#7a5233);box-shadow:0 30px 60px -30px rgba(60,40,20,.5)}
+  .art svg{position:absolute;inset:0;width:100%;height:100%}
+  .badge{position:absolute;left:-14px;bottom:36px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 18px 40px -18px rgba(0,0,0,.35);font-size:13px}
+  .badge strong{display:block;font-family:"Cormorant Garamond",serif;font-size:30px;line-height:1}
+  section{padding:84px 22px}
+  .wrap{max-width:1120px;margin:auto}
+  h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(34px,4.4vw,52px);line-height:1.05;margin:10px 0 14px}
+  .sub{color:var(--muted);max-width:560px}
+  .services{background:#fff}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .card{border:1px solid #eee2d4;border-radius:22px;padding:26px;background:var(--cream);transition:transform .25s,box-shadow .25s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(80,50,20,.45)}
+  .card .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--sand);color:var(--ink);margin-bottom:16px}
+  .card h3{font-size:18px;margin-bottom:6px}
+  .card p{font-size:14.5px;color:var(--muted)}
+  .card .tag{display:inline-block;margin-top:14px;font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.06em;text-transform:uppercase}
+  .feature{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .sw{aspect-ratio:1/1.6;border-radius:120px;box-shadow:inset 0 -30px 40px -20px rgba(0,0,0,.25)}
+  .why{background:var(--ink);color:#f3e9de}
+  .why .sub{color:#c9bcae}
+  .why .grid .card{background:#2a251f;border-color:#3a322b}
+  .why .card p{color:#c9bcae}
+  .why .card .ic{background:#3a322b;color:#e8c39b}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+  blockquote{background:#fff;border-radius:22px;padding:26px;font-family:"Cormorant Garamond",serif;font-size:21px;line-height:1.3;border:1px solid #eee2d4}
+  blockquote small{display:block;margin-top:14px;font-family:Manrope,sans-serif;font-size:12.5px;color:var(--muted)}
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+  .box{background:#fff;border-radius:26px;padding:34px;border:1px solid #eee2d4}
+  .box dl{display:grid;grid-template-columns:110px 1fr;gap:12px 10px;margin:22px 0 26px;font-size:15px}
+  .box dt{color:var(--muted)}
+  .map{border-radius:26px;overflow:hidden;min-height:300px;background:
+     repeating-linear-gradient(0deg,#efe4d6 0 1px,transparent 1px 46px),
+     repeating-linear-gradient(90deg,#efe4d6 0 1px,transparent 1px 46px),#f9f4ee;position:relative;border:1px solid #eee2d4}
+  .pin{position:absolute;left:50%;top:46%;transform:translate(-50%,-100%);text-align:center;font-weight:700;font-size:13px}
+  .pin i{display:block;width:34px;height:34px;margin:0 auto 6px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--rose);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+  footer{text-align:center;padding:34px 22px 90px;color:var(--muted);font-size:13px}
+  .float{position:fixed;right:18px;bottom:18px;z-index:30;box-shadow:0 14px 30px -10px rgba(0,0,0,.4)}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  .btn{white-space:nowrap}
+  @media(max-width:860px){.nav ul{display:none}section{padding:60px 22px}.hero,.feature,.visit{grid-template-columns:1fr}.grid,.quotes{grid-template-columns:1fr}.art{max-width:380px;margin:auto;width:100%}.hero{padding-top:40px}}
+</style>
+</head>
+<body>
+<div class="note">✦ <b>Website preview</b> designed for Iconic Looks Salon by Utsav Chakraborty. Not the official website yet.</div>
+<header><nav class="nav">
+  <a class="logo" href="#">Iconic <span>Looks</span></a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#colour">Colour</a></li><li><a href="#why">Why us</a></li><li><a href="#visit">Visit</a></li></ul>
+  <a class="btn" href="tel:+919899943298">Book a slot</a>
+</nav></header>
+
+<main>
+<div class="hero">
+  <div class="reveal">
+    <div class="eyebrow">Unisex salon · Sector 76, Noida</div>
+    <h1>Hair that turns <em>heads,</em> service that brings you back.</h1>
+    <p class="lead">Balayage, highlights, cuts and grooming by a team our guests keep praising for their warmth, skill and a salon that feels calm from the moment you walk in.</p>
+    <div class="cta">
+      <a class="btn wa" href="https://wa.me/919899943298?text=Hi%20Iconic%20Looks%2C%20I%27d%20like%20to%20book%20an%20appointment">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11 11 0 0 0 3.3 17.2L2 22l4.9-1.3A11 11 0 1 0 20.5 3.5Zm-8.5 17a9 9 0 0 1-4.6-1.3l-.3-.2-2.9.8.8-2.8-.2-.3A9 9 0 1 1 12 20.5Zm5-6.7c-.3-.1-1.6-.8-1.9-.9s-.4-.1-.6.1-.7.9-.8 1-.3.2-.6.1a7.4 7.4 0 0 1-3.7-3.2c-.3-.5.3-.4.8-1.4a.5.5 0 0 0 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3Z"/></svg>
+        Book on WhatsApp</a>
+      <a class="btn light" href="#services">See services</a>
+    </div>
+    <div class="rating"><span class="stars">★★★★★</span><span><b>4.5</b> on Google · 850+ reviews</span></div>
+  </div>
+  <div class="art reveal" aria-hidden="true">
+    <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+      <defs><linearGradient id="h" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b2416"/><stop offset=".55" stop-color="#8a5a35"/><stop offset="1" stop-color="#e7c08f"/></linearGradient></defs>
+      <path d="M120 90c40-60 170-60 205 15 30 65 10 120 25 190 15 75 50 120 30 205H70c-25-90 10-140 15-210 5-75-10-130 35-200Z" fill="url(#h)" opacity=".95"/>
+      <path d="M150 120c25-30 95-30 115 10" stroke="#f3d6bd" stroke-width="6" fill="none" opacity=".6" stroke-linecap="round"/>
+      <path d="M140 200c10 80-20 150-5 240M300 190c-5 90 25 160 10 250M220 150c5 100-10 190 5 300" stroke="#f1cf9f" stroke-width="5" fill="none" opacity=".55" stroke-linecap="round"/>
+    </svg>
+    <div class="badge"><strong>850+</strong>happy Google reviews</div>
+  </div>
+</div>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="eyebrow">Services</div>
+  <h2 class="reveal">Everything for hair, skin &amp; grooming</h2>
+  <p class="sub reveal">Prices vary by hair length and product. Message us on WhatsApp for today's rates and offers.</p>
+  <div class="grid">
+    <div class="card reveal"><div class="ic">✦</div><h3>Balayage &amp; highlights</h3><p>Soft, sun-kissed colour hand-painted to suit your skin tone and haircut.</p><span class="tag">Signature</span></div>
+    <div class="card reveal"><div class="ic">✂</div><h3>Haircuts &amp; styling</h3><p>Precision cuts, blow-dries and party styling for women, men and kids.</p><span class="tag">Unisex</span></div>
+    <div class="card reveal"><div class="ic">◐</div><h3>Global colour</h3><p>Full colour, root touch-ups and fashion shades with salon-grade products.</p><span class="tag">Colour</span></div>
+    <div class="card reveal"><div class="ic">❀</div><h3>Hair spa &amp; treatments</h3><p>Smoothening, keratin and nourishing spa treatments for frizz-free hair.</p><span class="tag">Care</span></div>
+    <div class="card reveal"><div class="ic">◎</div><h3>Skin &amp; facials</h3><p>Clean-ups, facials and de-tan treatments for a fresh, even glow.</p><span class="tag">Glow</span></div>
+    <div class="card reveal"><div class="ic">☾</div><h3>Beard &amp; grooming</h3><p>Beard shaping, shaves and grooming done neatly and quickly.</p><span class="tag">Men</span></div>
+  </div>
+</div></section>
+
+<section id="colour"><div class="wrap feature">
+  <div class="reveal">
+    <div class="eyebrow">Our speciality</div>
+    <h2>Colour that looks natural in every light</h2>
+    <p class="sub">Guests come back for our balayage and highlights. We start with a short consultation, match tones to your skin and lifestyle, and protect your hair through every step, so the colour grows out beautifully.</p>
+    <div class="cta"><a class="btn" href="https://wa.me/919899943298?text=Hi%2C%20I%27d%20like%20a%20colour%20consultation">Ask for a colour consultation</a></div>
+  </div>
+  <div class="swatches reveal" aria-hidden="true">
+    <div class="sw" style="background:linear-gradient(#5a3a24,#c89b6a)"></div>
+    <div class="sw" style="background:linear-gradient(#2c1b12,#8a5a35)"></div>
+    <div class="sw" style="background:linear-gradient(#6b3a30,#d29a86)"></div>
+    <div class="sw" style="background:linear-gradient(#3d2a1d,#e2c49a)"></div>
+  </div>
+</div></section>
+
+<section class="why" id="why"><div class="wrap">
+  <div class="eyebrow">Why guests choose us</div>
+  <h2 class="reveal">The salon Sector 76 trusts</h2>
+  <p class="sub reveal">What our reviews keep mentioning:</p>
+  <div class="grid">
+    <div class="card reveal"><div class="ic">♡</div><h3>Warm, polite staff</h3><p>A team that listens first and makes you feel looked after, every visit.</p></div>
+    <div class="card reveal"><div class="ic">✧</div><h3>Calm, clean ambience</h3><p>A relaxing space to unwind while we take care of your look.</p></div>
+    <div class="card reveal"><div class="ic">★</div><h3>Skilled colour work</h3><p>Balayage and highlights that look natural and last.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">Reviews</div>
+  <h2 class="reveal">Loved on Google</h2>
+  <div class="quotes">
+    <blockquote class="reveal">"Your best review will go here, pulled from your Google profile."<small>Google review</small></blockquote>
+    <blockquote class="reveal">"A second review about the staff and the ambience."<small>Google review</small></blockquote>
+    <blockquote class="reveal">"A third review about colour or balayage results."<small>Google review</small></blockquote>
+  </div>
+</div></section>
+
+<section id="visit" style="background:#fff"><div class="wrap visit">
+  <div class="box reveal">
+    <div class="eyebrow">Visit us</div>
+    <h2>Book your next look</h2>
+    <dl>
+      <dt>Address</dt><dd>Amrapali Princely Estate, Sector 76, Noida, Uttar Pradesh</dd>
+      <dt>Phone</dt><dd><a href="tel:+919899943298">098999 43298</a></dd>
+      <dt>Hours</dt><dd>Open daily (your timings go here)</dd>
+    </dl>
+    <div class="cta" style="margin:0">
+      <a class="btn wa" href="https://wa.me/919899943298?text=Hi%20Iconic%20Looks%2C%20I%27d%20like%20to%20book%20an%20appointment">Book on WhatsApp</a>
+      <a class="btn light" href="https://www.google.com/maps/search/?api=1&query=Iconic+Looks+Salon+Sector+76+Noida">Get directions</a>
+    </div>
+  </div>
+  <div class="map reveal"><div class="pin"><i></i>Iconic Looks Salon</div></div>
+</div></section>
+</main>
+
+<footer>© Iconic Looks Salon, Sector 76, Noida · Preview designed by Utsav Chakraborty</footer>
+<a class="btn wa float" href="https://wa.me/919899943298?text=Hi%20Iconic%20Looks%2C%20I%27d%20like%20to%20book%20an%20appointment">WhatsApp</a>
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

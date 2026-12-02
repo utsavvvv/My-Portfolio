@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Spartan Gym &amp; Spa · Sector 62, Noida (website preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0d0d0e;--panel:#17171a;--line:#2a2a2f;--red:#e3342f;--gold:#f2b544;--text:#f3f3f3;--muted:#a3a3ab}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .note{background:var(--gold);color:#111;font-size:12.5px;text-align:center;padding:8px 14px;font-weight:600}
+  header{position:sticky;top:0;z-index:20;background:rgba(13,13,14,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{max-width:1140px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px}
+  .logo{font-family:Oswald,sans-serif;font-size:24px;letter-spacing:.06em;text-transform:uppercase}
+  .logo b{color:var(--red)}
+  .nav ul{display:flex;gap:26px;list-style:none;font-size:14px;color:var(--muted);font-weight:500}
+  .nav ul a:hover{color:#fff}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;padding:13px 24px;border-radius:10px;font-weight:700;font-size:14.5px;letter-spacing:.02em;transition:transform .2s,filter .2s}
+  .btn:hover{transform:translateY(-2px);filter:brightness(1.1)}
+  .btn.ghost{background:transparent;border:1.5px solid #fff}
+  .btn.wa{background:#1f9d55}
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero:before{content:"";position:absolute;inset:0;background:
+     radial-gradient(60% 70% at 85% 30%,rgba(227,52,47,.35),transparent 60%),
+     radial-gradient(40% 50% at 10% 90%,rgba(242,181,68,.18),transparent 60%)}
+  .hero .in{position:relative;max-width:1140px;margin:auto;padding:90px 22px 100px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  .eyebrow{font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  h1{font-family:Oswald,sans-serif;text-transform:uppercase;font-size:clamp(48px,7.5vw,96px);line-height:.95;margin:16px 0 20px}
+  h1 span{color:var(--red)}
+  .lead{color:var(--muted);font-size:17.5px;max-width:540px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0}
+  .stats{display:flex;gap:34px;flex-wrap:wrap}
+  .stat strong{display:block;font-family:Oswald,sans-serif;font-size:34px;line-height:1}
+  .stat span{font-size:13px;color:var(--muted)}
+  .clock{aspect-ratio:1;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;position:relative;background:radial-gradient(circle,#1d1d21 0,#0d0d0e 70%)}
+  .clock:after{content:"";position:absolute;inset:14px;border-radius:50%;border:10px solid transparent;border-top-color:var(--red);border-right-color:var(--red);animation:spin 6s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .clock div{text-align:center}
+  .clock strong{font-family:Oswald,sans-serif;font-size:78px;line-height:1}
+  .clock span{display:block;color:var(--muted);letter-spacing:.2em;text-transform:uppercase;font-size:13px}
+  section{padding:86px 22px;border-bottom:1px solid var(--line)}
+  .wrap{max-width:1140px;margin:auto}
+  h2{font-family:Oswald,sans-serif;text-transform:uppercase;font-size:clamp(34px,4.6vw,54px);line-height:1;margin:12px 0 14px}
+  .sub{color:var(--muted);max-width:580px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .25s,border-color .25s}
+  .card:hover{transform:translateY(-4px);border-color:var(--red)}
+  .card .ic{font-size:26px;margin-bottom:12px}
+  .card h3{font-size:18px;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:14.5px}
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+  .plan{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:30px;display:flex;flex-direction:column}
+  .plan.hot{border-color:var(--red);box-shadow:0 0 0 1px var(--red),0 30px 60px -30px rgba(227,52,47,.6)}
+  .plan h3{font-family:Oswald,sans-serif;text-transform:uppercase;font-size:24px}
+  .plan .price{font-family:Oswald,sans-serif;font-size:40px;margin:10px 0 4px}
+  .plan .price small{font-size:15px;color:var(--muted);font-family:Inter}
+  .plan ul{list-style:none;margin:16px 0 24px;color:var(--muted);font-size:14.5px;flex:1}
+  .plan li{padding:7px 0;border-bottom:1px dashed var(--line)}
+  .plan li:before{content:"✓ ";color:var(--red);font-weight:700}
+  .tagline{display:inline-block;background:var(--red);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:12px;align-self:flex-start}
+  .visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .box{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:32px}
+  .box dl{display:grid;grid-template-columns:100px 1fr;gap:12px;margin:20px 0 26px;font-size:15px}
+  .box dt{color:var(--muted)}
+  footer{text-align:center;padding:34px 22px 90px;color:var(--muted);font-size:13px}
+  .float{position:fixed;right:18px;bottom:18px;z-index:30;box-shadow:0 14px 30px -10px rgba(0,0,0,.6)}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+  .reveal.in{opacity:1;transform:none}
+  .btn{white-space:nowrap}
+  @media(max-width:860px){.nav ul{display:none}.logo{font-size:19px;white-space:nowrap}.nav .btn{padding:10px 16px}.hero .in{padding:44px 22px 60px}section{padding:60px 22px}.hero .in,.visit{grid-template-columns:1fr}.grid,.plans{grid-template-columns:1fr}.clock{max-width:260px;margin:auto;width:100%}}
+</style>
+</head>
+<body>
+<div class="note">Website preview designed for Spartan Gym &amp; Spa by Utsav Chakraborty. Not the official website yet.</div>
+<header><nav class="nav">
+  <a class="logo" href="#">Spartan <b>Gym</b> &amp; Spa</a>
+  <ul><li><a href="#train">Training</a></li><li><a href="#plans">Memberships</a></li><li><a href="#visit">Visit</a></li></ul>
+  <a class="btn" href="tel:+918882770000">Free trial</a>
+</nav></header>
+
+<div class="hero"><div class="in">
+  <div class="reveal">
+    <div class="eyebrow">Sector 62, Noida · Open 24 hours</div>
+    <h1>Train like a <span>Spartan.</span> Any hour.</h1>
+    <p class="lead">A 24-hour gym and spa with trainers who actually push and support you. Whether you train before your shift or after midnight, the doors are open.</p>
+    <div class="cta">
+      <a class="btn wa" href="https://wa.me/918882770000?text=Hi%20Spartan%20Gym%2C%20I%27d%20like%20a%20free%20trial%20session">Book a free trial on WhatsApp</a>
+      <a class="btn ghost" href="#plans">See memberships</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>4.6★</strong><span>Google rating</span></div>
+      <div class="stat"><strong>200+</strong><span>reviews</span></div>
+      <div class="stat"><strong>24/7</strong><span>access</span></div>
+    </div>
+  </div>
+  <div class="clock reveal" aria-hidden="true"><div><strong>24</strong><span>hours open</span></div></div>
+</div></div>
+
+<section id="train"><div class="wrap">
+  <div class="eyebrow">Training</div>
+  <h2 class="reveal">Everything you need under one roof</h2>
+  <p class="sub reveal">From your first day to your next PR, our trainers build the plan with you and stay with you.</p>
+  <div class="grid">
+    <div class="card reveal"><div class="ic">🏋️</div><h3>Strength &amp; weights</h3><p>Free weights, racks and machines for every muscle group.</p></div>
+    <div class="card reveal"><div class="ic">❤️</div><h3>Cardio zone</h3><p>Treadmills, cycles and cross-trainers for fat loss and stamina.</p></div>
+    <div class="card reveal"><div class="ic">🎯</div><h3>Personal training</h3><p>One-to-one coaching with diet guidance and progress tracking.</p></div>
+    <div class="card reveal"><div class="ic">🔥</div><h3>Functional &amp; HIIT</h3><p>High-energy sessions to build real-world strength fast.</p></div>
+    <div class="card reveal"><div class="ic">🧖</div><h3>Spa &amp; recovery</h3><p>Relax and recover after training in our spa.</p></div>
+    <div class="card reveal"><div class="ic">🌙</div><h3>24-hour access</h3><p>Night-shift friendly. Train whenever your day allows.</p></div>
+  </div>
+</div></section>
+
+<section id="plans"><div class="wrap">
+  <div class="eyebrow">Memberships</div>
+  <h2 class="reveal">Pick your plan</h2>
+  <p class="sub reveal">Your real prices and current offers go here. Ask on WhatsApp for today's rates.</p>
+  <div class="plans">
+    <div class="plan reveal"><h3>Monthly</h3><div class="price">₹ — <small>/month</small></div><ul><li>Full gym access</li><li>24-hour entry</li><li>Trainer guidance</li></ul><a class="btn ghost" href="https://wa.me/918882770000?text=Hi%2C%20monthly%20membership%20price%3F">Ask price</a></div>
+    <div class="plan hot reveal"><span class="tagline">Most popular</span><h3>Quarterly</h3><div class="price">₹ — <small>/3 months</small></div><ul><li>Everything in Monthly</li><li>Diet plan</li><li>Progress check-ins</li></ul><a class="btn" href="https://wa.me/918882770000?text=Hi%2C%20quarterly%20membership%20price%3F">Ask price</a></div>
+    <div class="plan reveal"><h3>Personal training</h3><div class="price">₹ — <small>/month</small></div><ul><li>One-to-one coaching</li><li>Custom workout + diet</li><li>Weekly tracking</li></ul><a class="btn ghost" href="https://wa.me/918882770000?text=Hi%2C%20personal%20training%20price%3F">Ask price</a></div>
+  </div>
+</div></section>
+
+<section id="visit"><div class="wrap visit">
+  <div class="box reveal">
+    <div class="eyebrow">Visit</div>
+    <h2>Start with a free trial</h2>
+    <dl>
+      <dt>Address</dt><dd>RN 39, B Block, Sector 62, Noida, Uttar Pradesh</dd>
+      <dt>Phone</dt><dd><a href="tel:+918882770000">088827 70000</a></dd>
+      <dt>Hours</dt><dd>Open 24 hours</dd>
+    </dl>
+    <div class="cta" style="margin:0">
+      <a class="btn wa" href="https://wa.me/918882770000?text=Hi%20Spartan%20Gym%2C%20I%27d%20like%20a%20free%20trial%20session">WhatsApp us</a>
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Spartan+Gym+Spa+Sector+62+Noida">Directions</a>
+    </div>
+  </div>
+  <div class="box reveal">
+    <div class="eyebrow">What members say</div>
+    <h2>Real reviews</h2>
+    <p class="sub">Your best Google reviews go here, for example how supportive the trainers are and how much members love the 24-hour access.</p>
+  </div>
+</div></section>
+
+<footer>© Spartan Gym &amp; Spa, Sector 62, Noida · Preview designed by Utsav Chakraborty</footer>
+<a class="btn wa float" href="https://wa.me/918882770000?text=Hi%20Spartan%20Gym%2C%20I%27d%20like%20a%20free%20trial%20session">WhatsApp</a>
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
