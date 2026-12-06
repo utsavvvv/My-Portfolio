@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>DFW Mobile Details</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0f18);--ink:light-dark(#111827,#f1f4fb);--soft:light-dark(#4b5565,#bcc4d8);--main:#121826;--main2:light-dark(#121826,#e0242f);--tint:light-dark(#eef1f6,#161d2c);--tint2:light-dark(#cfd6e3,#2a3448);--acc:#e0242f;--accink:#ffffff;--line:light-dark(#dde2ec,#2c3448);--card:light-dark(#ffffff,#131a28)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px}p{margin:0}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.preview{background:var(--acc);color:var(--accink);font-size:14px;text-align:center;padding:8px 16px;font-weight:600}
+nav{position:sticky;top:0;z-index:5;background:var(--main);color:#fff;padding:12px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font-family:Archivo,sans-serif;font-weight:800;font-size:19px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo svg{width:28px;height:28px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;font-weight:600;font-size:15px;opacity:.9}nav ul a:hover{opacity:1;text-decoration:underline}
+.hero{background:var(--main);color:#fff;padding-top:clamp(28px,4vw,56px);padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:end}
+.hero .copy{padding-bottom:clamp(40px,6vw,88px)}
+.hero h1{font-size:clamp(40px,6vw,66px)}
+.hero p.lead{font-size:clamp(18px,2vw,21px);margin:18px 0 28px;max-width:36ch;opacity:.9}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn.primary{background:var(--acc);color:var(--accink)}
+.btn.ghost{border-color:#ffffffaa;color:#fff;background:transparent}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.proof{display:flex;align-items:center;gap:12px;margin-top:28px;font-weight:600;color:#fff}
+.proof b{font-family:Archivo,sans-serif;font-size:34px;color:var(--acc);line-height:1}
+.scene{display:block;width:100%;height:auto;max-height:520px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:36px}
+.head p{color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.svc svg{width:44px;height:44px}.svc p{color:var(--soft);font-size:16px}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+.why{background:var(--tint)}
+.why .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.big{background:var(--main);color:#fff;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:12px}
+.big b{font-family:Archivo,sans-serif;font-size:clamp(56px,8vw,88px);line-height:.9;color:var(--acc)}
+.big span{font-size:19px;font-weight:600}.big small{font-size:14px;opacity:.8}
+.points{display:flex;flex-direction:column;gap:22px;margin-top:24px}
+.pt{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px}
+.pt i{width:44px;height:44px;border-radius:50%;background:var(--acc);display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--accink);font-family:Archivo,sans-serif}
+.pt p{color:var(--soft);font-size:16px}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;margin-top:32px}
+.ph{border:2px dashed var(--tint2);border-radius:18px;padding:22px;color:var(--soft);font-size:15px;background:var(--card)}
+.ph strong{display:block;color:var(--ink);margin-bottom:6px}
+.slot{display:inline-block;border:1.5px dashed currentColor;border-radius:8px;padding:2px 10px;font-size:15px;opacity:.85;white-space:nowrap}
+.area .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.area p{color:var(--soft);margin-top:14px}
+.map{aspect-ratio:4/3;border-radius:24px;display:block;width:100%}
+.contact{background:var(--main);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.contact p{opacity:.9;margin-top:14px}
+.lines{margin-top:28px;display:flex;flex-direction:column;gap:14px;font-weight:600}
+.lines div{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+form{background:var(--card);color:var(--ink);border-radius:24px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+form .full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:96px;resize:vertical}
+form .btn{background:var(--main2);color:#fff;width:100%}
+#done{display:none;grid-column:1/-1;background:var(--tint);border-radius:12px;padding:14px;font-size:15px}
+footer{background:#080b12;color:#c9cfdd;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{color:#fff;font-family:Archivo,sans-serif}
+.spark{transform-origin:center;transform-box:fill-box;animation:tw 2.6s ease-in-out infinite}
+.spark:nth-of-type(2n){animation-delay:1.1s}
+@keyframes tw{0%,100%{opacity:.35;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.spark{animation:none}html{scroll-behavior:auto}}
+@media(max-width:860px){.hero .wrap,.why .wrap,.area .wrap,.contact .wrap,.head{grid-template-columns:minmax(0,1fr)}.hero .copy{padding-bottom:0}.hero h1{font-size:clamp(38px,10vw,54px)}}
+@media(max-width:600px){nav ul{display:none}form{grid-template-columns:minmax(0,1fr)}.hero .wrap{gap:8px}}
+</style>
+</head>
+<body>
+<div class="preview">Website preview made by Utsav for DFW Mobile Details. Not live yet.</div>
+<nav><div class="wrap"><a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 21c0-4 2-6 6-6l4-4h8l5 4c3 0 4 2 4 6v3H3z" fill="#e0242f"/><circle cx="9" cy="24" r="3" fill="#fff"/><circle cx="23" cy="24" r="3" fill="#fff"/></svg>DFW Mobile Details</a><ul><li><a href="#services">Services</a></li><li><a href="#why">Why us</a></li><li><a href="#area">Service area</a></li><li><a href="#quote">Book a detail</a></li></ul></div></nav>
+<header class="band hero" id="top"><div class="wrap">
+  <div class="copy">
+    <h1>Showroom shine, done in your driveway</h1>
+    <p class="lead">Mobile detailing across Dallas-Fort Worth, from paint and interior restoration to ceramic coatings.</p>
+    <div class="btns"><a class="btn primary" href="#quote">Book a detail</a><a class="btn ghost" href="#services">See services</a></div>
+    <div class="proof"><b>7-7</b><span>open 7am to 7pm,<br>every day</span></div>
+  </div>
+  <svg class="scene" viewBox="0 0 600 440" preserveAspectRatio="xMidYMax meet" role="img" aria-label="A glossy freshly detailed car with light reflecting off the paint and a spray bottle beside it">
+ <defs><linearGradient id="paint" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff4d57"/><stop offset="1" stop-color="#a5111a"/></linearGradient>
+ <linearGradient id="win" x1="0" x2="1"><stop offset="0" stop-color="#9fb4d6"/><stop offset="1" stop-color="#4a6086"/></linearGradient>
+ <path id="sp" d="M0-14 3-3 14 0 3 3 0 14-3 3-14 0-3-3z"/></defs>
+ <ellipse cx="300" cy="412" rx="260" ry="16" fill="#000" opacity=".35"/>
+ <path d="M70 330c0-40 20-60 70-66l70-60c20-16 40-22 80-22h90c40 0 60 10 84 30l50 48c50 6 76 26 76 70v20H70z" fill="url(#paint)"/>
+ <path d="M220 214c16-14 34-18 66-18h40v66H170z" fill="url(#win)"/><path d="M340 196h28c32 0 48 8 66 24l34 42H340z" fill="url(#win)"/>
+ <path d="M240 210l-34 50h16l34-50z" fill="#fff" opacity=".5"/>
+ <path d="M100 300c120-30 300-30 420 0" stroke="#fff" stroke-width="5" fill="none" opacity=".55" stroke-linecap="round"/>
+ <circle cx="170" cy="352" r="46" fill="#111"/><circle cx="170" cy="352" r="24" fill="#c7ced9"/>
+ <circle cx="440" cy="352" r="46" fill="#111"/><circle cx="440" cy="352" r="24" fill="#c7ced9"/>
+ <rect x="530" y="296" width="20" height="12" rx="3" fill="#ffe08a"/>
+ <g><path d="M30 404v-60c0-8 4-12 10-14h16c6 2 10 6 10 14v60z" fill="#fff"/><path d="M42 330v-14h12v14z" fill="#dde2ec"/><path d="M36 316h26l10 8h-8l-6-4H36z" fill="#e0242f"/></g>
+ <g fill="#fff"><use class="spark" href="#sp" x="300" y="250"/><use class="spark" href="#sp" x="470" y="230"/><use class="spark" href="#sp" x="130" y="290"/><use class="spark" href="#sp" x="380" y="150"/></g>
+</svg>
+</div></header>
+<section class="band" id="services"><div class="wrap">
+  <div class="head"><h2>Detailing that comes to you</h2><p>We bring the equipment to your home or work, so your car gets restored while you get on with your day.</p></div>
+  <div class="grid"><article class="svc"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#e0242f"/><path d="M12 26c0-4 2-6 6-6l3-3h6l4 3c2 0 3 2 3 6v2H12z" fill="#121826"/></svg><h3>Paint restoration</h3><p>Bring back gloss and remove swirls and dull spots from faded paint.</p></article><article class="svc"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#e0242f"/><path d="M16 12h8v12h6v6H14V14z" fill="#121826"/></svg><h3>Interior restoration</h3><p>Seats, carpets and dash deep-cleaned so the inside feels new again.</p></article><article class="svc"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#e0242f"/><path d="M22 11l9 4v6c0 6-4 10-9 12-5-2-9-6-9-12v-6z" fill="#121826"/></svg><h3>Ceramic coatings</h3><p>Long-lasting protection that keeps the shine and makes washing easier.</p></article><article class="svc"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#e0242f"/><rect x="12" y="13" width="20" height="18" rx="3" fill="#121826"/><path d="M16 19h12M16 24h8" stroke="#fff" stroke-width="2.5"/></svg><h3>Full detail packages</h3><p>Inside and out in one visit. Package names and prices go here.</p></article></div>
+  <p class="note">Packages and prices are placeholders for the preview. They'll match DFW Mobile Details' real menu on the live site.</p>
+</div></section>
+<section class="band why" id="why">
+  <div class="wrap">
+    <div class="big"><b>7 days</b><span>a week, 7am to 7pm, so there's always a slot that fits</span><small>Hours from DFW Mobile Details' Yelp listing, early December 2026.</small></div>
+    <div><h2>Why drivers book DFW Mobile Details</h2><div class="points"><div class="pt"><i>1</i><div><h3>We come to you</h3><p>No driving across town or waiting in a lobby.</p></div></div><div class="pt"><i>2</i><div><h3>Restoration, not just a wash</h3><p>Paint and interior work that brings a car back, not a quick rinse.</p></div></div><div class="pt"><i>3</i><div><h3>Before and after you can see</h3><p>A gallery of real results goes here, straight from your Instagram.</p></div></div></div></div>
+  </div>
+  <div class="wrap"><div class="reviews"><div class="ph"><strong>Customer review 1 goes here</strong>A real Yelp review with the customer's first name, once DFW Mobile Details says it's OK to use.</div><div class="ph"><strong>Customer review 2 goes here</strong>A real Yelp review with the customer's first name, once DFW Mobile Details says it's OK to use.</div><div class="ph"><strong>Customer review 3 goes here</strong>A real Yelp review with the customer's first name, once DFW Mobile Details says it's OK to use.</div></div></div>
+</section>
+<section class="band area" id="area"><div class="wrap">
+  <div><h2>Where we detail</h2><p>Serving Dallas-Fort Worth, including <span class="slot">Cities go here</span>.</p><p>Not sure if you're covered? Ask when you book.</p></div>
+  <svg class="map" viewBox="0 0 400 300" role="img" aria-label="Simple map showing the service area">
+      <rect width="400" height="300" fill="#eef1f6"/>
+      <g stroke="#cfd6e3" stroke-width="10" fill="none" stroke-linecap="round">
+        <path d="M-10 90C80 70 140 120 230 100S360 60 410 80"/><path d="M-10 220C90 240 170 190 260 210S360 250 410 230"/>
+        <path d="M120 -10C110 80 150 160 130 310"/><path d="M290 -10C300 90 260 180 290 310"/></g>
+      <circle cx="200" cy="150" r="105" fill="#121826" opacity=".12"/>
+      <circle cx="200" cy="150" r="105" fill="none" stroke="#121826" stroke-width="2.5" stroke-dasharray="7 7"/>
+      <path d="M200 168c-22-22-30-36-30-50a30 30 0 0 1 60 0c0 14-8 28-30 50z" fill="#e0242f" stroke="#121826" stroke-width="3"/>
+      <circle cx="200" cy="118" r="10" fill="#121826"/></svg>
+</div></section>
+<section class="band contact" id="quote"><div class="wrap">
+  <div><h2>Book a detail</h2><p>Tell us about the car and when suits you. We'll confirm a time.</p><div class="lines"><div>Call or text <span class="slot">Phone number goes here</span></div><div>Instagram <span class="slot">Handle goes here</span></div><div>Open every day, 7am to 7pm</div></div></div>
+  <form id="qf" novalidate>
+    <label>Name<input autocomplete="name" placeholder="Chris Moore"></label>
+    <label>Phone or email<input placeholder="How should we reach you?"></label>
+    <label>Service<select><option>Paint restoration</option><option>Interior restoration</option><option>Ceramic coatings</option><option>Full detail packages</option></select></label>
+    <label>Vehicle<select><option>Car</option><option>SUV or truck</option><option>Van</option></select></label>
+    <label class="full">Anything else?<textarea placeholder="Year and model, address, best day and time"></textarea></label>
+    <button class="btn full" type="submit">Request my booking</button>
+    <div id="done" role="status">This is a preview, so the form isn't connected yet. On the live site, this request goes straight to DFW Mobile Details.</div>
+  </form>
+</div></section>
+<footer class="band"><div class="wrap">
+  <div><b>DFW Mobile Details</b><br>Mobile detailing in Dallas-Fort Worth. Open every day, 7am to 7pm.</div>
+  <div>Preview by Utsav, web designer.<br>Dashed boxes are placeholders for DFW Mobile Details' details.</div>
+</div></footer>
+<script>document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('done').style.display='block'});</script>
+</body>
+</html>
