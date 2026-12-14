@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Local Lawn Services | Austin, TX</title>
+<style>
+:root{--main:#1f6f78;--deep:#144a50;--acc:#ffd166;--accink:#2b1c00;--tint:#e6f3f4;--ink:#16201d;--soft:#4f5b58;--line:#dfe5e3;--bg:#ffffff;--card:#ffffff}
+@media (prefers-color-scheme:dark){:root{--ink:#eef2f1;--soft:#b7c2bf;--line:#2c3533;--bg:#101615;--card:#161e1c;--tint:#1a2422}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:hidden}
+h1,h2,h3{line-height:1.1;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(26px,4vw,38px)}h3{font-size:19px}p{margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+.preview{background:#1d1d1d;color:#fff;text-align:center;font-size:14px;padding:8px 16px;font-weight:600}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:12px max(5vw,16px)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:19px;text-decoration:none}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;font-weight:600;font-size:15px;opacity:.9}
+.hero{background:var(--main);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.kicker{text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:700;opacity:.85}
+.hero h1{font-size:clamp(36px,5.5vw,60px);margin:10px 0 16px}
+.lead{font-size:clamp(17px,2vw,20px);opacity:.92;max-width:40ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:16px;cursor:pointer;font-family:inherit}
+.btn.primary{background:var(--acc);color:var(--accink)}
+.btn.ghost{border-color:#ffffffb3;color:#fff}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.scene{width:100%;height:auto;display:block}
+.facts{list-style:none;padding:0;margin:28px 0 0;display:flex;gap:14px;flex-wrap:wrap}
+.facts li{background:#ffffff1f;border:1px solid #ffffff40;border-radius:14px;padding:10px 14px;display:flex;flex-direction:column;font-size:14px}
+.facts b{font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:30px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.svc svg{width:44px;height:44px;background:var(--tint);border-radius:12px;padding:6px}
+.svc p{color:var(--soft);font-size:16px}
+.about{background:var(--tint)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.about .txt{display:flex;flex-direction:column;gap:14px;color:var(--soft)}
+.ph{border:2px dashed var(--line);border-radius:18px;aspect-ratio:4/3;display:grid;place-items:center;text-align:center;color:var(--soft);font-size:15px;padding:16px;background:var(--card)}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;margin-top:26px}
+.rev{margin:0;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:14px;padding:20px}
+.rev blockquote{margin:0 0 10px;font-size:17px}.rev figcaption{color:var(--soft);font-size:14px}
+.contact{background:var(--deep);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.lines{display:flex;flex-direction:column;gap:12px;margin-top:22px;font-weight:600}
+.lines a{text-decoration:none;border-bottom:2px solid var(--acc)}
+form{background:var(--card);color:var(--ink);border-radius:22px;padding:clamp(18px,3vw,30px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+form .full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px system-ui,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+textarea{min-height:96px;resize:vertical}
+form .btn{background:var(--main);color:#fff;width:100%}
+.small{font-size:14px;color:var(--soft)}
+footer{background:#111;color:#c8cfcd;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:860px){.hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav ul{display:none}form{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="preview" role="note">Preview made for Local Lawn Services by Utsav Chakraborty: not live yet</div>
+<nav><div class="wrap"><a class="logo" href="#top">Local Lawn Services</a><ul><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#quote">Free quote</a></li></ul></div></nav>
+<header class="band hero" id="top"><div class="wrap">
+ <div>
+  <div class="kicker">Lawn care north of Austin</div>
+  <h1>Lawn care from Tech Ridge to Leander</h1>
+  <p class="lead">Regular mowing and yard care for Austin, Round Rock and nearby. Call or text anytime.</p>
+  <div class="btns"><a class="btn primary" href="tel:+17374847977">Call or text (737) 484-7977</a><a class="btn ghost" href="#quote">Get a quote</a></div>
+  <ul class="facts"><li><b>Call or text</b><span>anytime</span></li><li><b>Tech Ridge to Leander</b><span>and Round Rock</span></li></ul>
+ </div>
+ <svg class="scene" viewBox="0 0 420 340" role="img" aria-label="Illustration of a home and tools">
+  <rect x="10" y="20" width="400" height="300" rx="28" fill="#ffffff1a"/>
+  <path d="M70 170L190 80l120 90v120H70z" fill="#fff"/>
+  <path d="M52 178L190 74l138 104" fill="none" stroke="var(--acc)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="166" y="210" width="48" height="80" rx="6" fill="var(--deep)"/>
+  <rect x="96" y="190" width="48" height="40" rx="5" fill="var(--tint)"/><rect x="236" y="190" width="48" height="40" rx="5" fill="var(--tint)"/>
+  <rect x="30" y="288" width="360" height="12" rx="6" fill="#ffffff55"/>
+  <g transform="translate(290 40) scale(1.6)" style="color:#fff"><path d="M6 36h32" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M10 36c0-8 2-14 6-20M18 36c0-10 1-16 4-24M26 36c0-8 3-14 8-18M32 36c0-5 1-9 4-12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></g><g transform="translate(30 60) scale(1.6)" style="color:#fff"><path d="M8 36C8 18 18 8 36 8c0 18-10 28-28 28z" fill="currentColor"/><path d="M8 36L26 18" stroke="#fff" stroke-width="2"/></g>
+ </svg>
+</div></header>
+<section class="band" id="services"><div class="wrap">
+ <h2>What we do</h2>
+ <p class="small" style="margin-top:10px">Bi-weekly or one-time service. Call or text for a quote.</p>
+ <div class="grid"><article class="svc"><svg viewBox="0 0 44 44" aria-hidden="true" style="color:var(--main)"><path d="M6 36h32" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M10 36c0-8 2-14 6-20M18 36c0-10 1-16 4-24M26 36c0-8 3-14 8-18M32 36c0-5 1-9 4-12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><h3>Mowing</h3><p>Regular cuts on a schedule that suits you.</p></article><article class="svc"><svg viewBox="0 0 44 44" aria-hidden="true" style="color:var(--main)"><path d="M8 36C8 18 18 8 36 8c0 18-10 28-28 28z" fill="currentColor"/><path d="M8 36L26 18" stroke="#fff" stroke-width="2"/></svg><h3>Edging and trimming</h3><p>Clean lines along walks and beds.</p></article><article class="svc"><svg viewBox="0 0 44 44" aria-hidden="true" style="color:var(--main)"><path d="M6 36h32" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M10 36c0-8 2-14 6-20M18 36c0-10 1-16 4-24M26 36c0-8 3-14 8-18M32 36c0-5 1-9 4-12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><h3>Weed eating</h3><p>Tidy up fence lines and edges.</p></article><article class="svc"><svg viewBox="0 0 44 44" aria-hidden="true" style="color:var(--main)"><circle cx="22" cy="16" r="11" fill="currentColor"/><rect x="19" y="24" width="6" height="14" rx="2" fill="currentColor"/></svg><h3>Yard cleanup</h3><p>Get the yard back in shape.</p></article></div>
+</div></section>
+<section class="band about" id="about"><div class="wrap">
+ <div class="txt"><h2 style="color:var(--ink)">Local lawn care</h2><p>Local Lawn Services provides lawn care in the area from Tech Ridge to Leander and Round Rock.</p><p>Call or text anytime to set up service.</p><p><b style="color:var(--ink)">Service area:</b> Austin, Round Rock and Leander, TX</p></div>
+ <div class="gal"><div class="ph">Your project photo</div><div class="ph">Your project photo</div><div class="ph">Before</div><div class="ph">After</div></div>
+</div></section>
+
+<section class="band contact" id="quote"><div class="wrap">
+ <div><h2>Get a free quote</h2><p style="margin-top:12px;opacity:.9">Tell Local Lawn Services what you need and where you are.</p>
+  <div class="lines"><div>Call or text: <a href="tel:+17374847977">(737) 484-7977</a></div><div>Email: <a href="mailto:infinit.joe3@gmail.com">infinit.joe3@gmail.com</a></div><div>Based in Austin, TX</div></div></div>
+ <form id="qf">
+  <label>Your name<input id="qn" autocomplete="name" required></label>
+  <label>Phone or email<input id="qc" required></label>
+  <label class="full">Service<select id="qs"><option>Mowing</option><option>Edging and trimming</option><option>Weed eating</option><option>Yard cleanup</option><option>Something else</option></select></label>
+  <label class="full">Details<textarea id="qd" placeholder="What needs doing, your neighborhood, and a good time to reach you"></textarea></label>
+  <button class="btn full" type="submit">Send my request</button>
+  <p class="small full">This opens your email app with the details filled in, addressed to infinit.joe3@gmail.com.</p>
+ </form>
+</div></section>
+<footer class="band"><div class="wrap"><div><b style="color:#fff">Local Lawn Services</b><br>Lawn care in the Austin area.</div><div>Website preview by Utsav Chakraborty, web designer.<br>Grey dashed boxes are placeholders for your own photos.</div></div></footer>
+<script>
+document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();
+var b='Name: '+document.getElementById('qn').value+'\nContact: '+document.getElementById('qc').value+'\nService: '+document.getElementById('qs').value+'\n\n'+document.getElementById('qd').value;
+location.href='mailto:infinit.joe3@gmail.com?subject='+encodeURIComponent('Quote request: '+document.getElementById('qs').value)+'&body='+encodeURIComponent(b);});
+</script>
+</body>
+</html>
